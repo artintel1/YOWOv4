@@ -152,7 +152,6 @@ class YOWOv3(torch.nn.Module):
             print("########################################################################")
             print()
             self.detection_head.initialize_biases()
-    
     def init_conv2d(self):
         """
         Initialize convolution parameters.
