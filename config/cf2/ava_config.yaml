@@ -110,7 +110,7 @@ backbone3D        : resnet
 fusion_module     : CFAM
 mode              : decoupled
 interchannels     : [256, 256, 256]
-pretrain_path     :  #/home/manh/Projects/Project_VU/weights/model_checkpoint/test_ava_resnet/ema_epoch_9.pth
+pretrain_path     : /home/diat/ava_new/YOWOv3/weights/model_checkpoint/epoch_2.pt #/home/manh/Projects/Project_VU/weights/model_checkpoint/test_ava_resnet/ema_epoch_9.pth
 data_root         : /home/diat/ava_new/AVA_Dataset
 img_size          : 224
 clip_length       : 16
